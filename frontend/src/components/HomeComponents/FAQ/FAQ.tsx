@@ -25,7 +25,10 @@ export const FAQ = () => {
 
       <h3 className="font-medium mt-4">
         Still have questions?{' '}
-        <HighlightLink rel="noreferrer noopener" href={'#contact'}>
+        <HighlightLink
+          rel="noreferrer noopener"
+          href={'https://ccextractor.org/public/general/support/'}
+        >
           Contact us
         </HighlightLink>
       </h3>
